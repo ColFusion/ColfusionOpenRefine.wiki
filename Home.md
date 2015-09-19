@@ -12,4 +12,6 @@ Then to run the project run:
 
 # How to run open refine project from Eclipse:
 
-Still working on it.
+To run refine from eclipse a system property must be specified with the location of the webapp. To do that, go to run or debug run configuration and on the Arguments tab in the VM arguments enter
+
+-Drefine.webapp=${workspace_loc:/openrefine-core/webapp}
